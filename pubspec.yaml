@@ -1,0 +1,23 @@
+name: secure_access
+description: Passcode setup and biometric authentication flow utilities for Flutter apps.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.3
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^10.0.0
+  shared_preferences: ^2.2.2
+  local_auth: ^2.1.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_secure_storage_platform_interface: ^2.0.1
+
+flutter:
+  uses-material-design: true
